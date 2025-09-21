@@ -1,0 +1,292 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VINCENT CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        #welcome-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body class="bg-white p-4 sm:p-8">
+
+    <!-- Welcome Screen -->
+    <div id="welcome-screen">
+        <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 animate-pulse">Welcome</h1>
+        <p class="text-lg text-gray-600 mb-6">To view my online CV, please click the button below.</p>
+        <button id="start-btn" class="bg-blue-600 text-white font-semibold py-3 px-6 rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-300">
+            Start
+        </button>
+    </div>
+
+    <!-- The 'sm:p-8' class here shows how padding changes on small screens and up. -->
+    <div class="max-w-3xl mx-auto bg-white rounded-xl overflow-hidden md:p-10 p-6">
+
+        <!-- Header Section -->
+        <header class="text-center mb-10">
+            <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-2">Vincent Carlo Eugenio</h1>
+            <p class="text-xl text-gray-600 font-medium">Job Seeker</p>
+            <p class="text-sm text-gray-500 mt-2">
+                <!-- The 'block sm:inline-block' classes make the text stack on mobile and appear on one line on larger screens. -->
+                <span class="block sm:inline-block">Malolos Bulacan, Philippines</span>
+                <br>
+                <span class="block sm:inline-block">vincentcarloeugenio@gmail.com</span>
+                <br>
+                <span class="block sm:inline-block">+63 (960) 914-4690</span>
+            </p>
+            <p class="text-gray-700 text-base leading-relaxed mt-6 max-w-2xl mx-auto">
+                A results-driven professional with a strong background in IT, sales, and retail. I excel at providing exceptional customer service, managing inventory, and overseeing daily store operations to drive a positive shopping experience.
+            </p>
+        </header>
+
+        <hr class="border-gray-200 mb-10">
+
+        <!-- Content Sections -->
+        <main class="space-y-10">
+            <!-- Work Experience Section -->
+            <section>
+                <h2 class="text-2xl font-bold text-gray-800 mb-4 pb-2">Work Experience</h2>
+                <div class="space-y-6">
+                    <!-- Job 1 -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800">Sales Associate</h3>
+                        <p class="text-gray-800 font-medium">Wilcon Depot Calumpit <span class="text-gray-500 text-sm font-normal">| Feb 2024 - Oct 2024</span></p>
+                        <ul class="list-disc list-inside text-gray-700 mt-2 space-y-1">
+                            <li>Assisted customers with product inquiries and provided recommendations to drive sales.</li>
+                            <li>Managed store inventory, restocked shelves, and maintained product displays.</li>
+                            <li>Processed sales transactions accurately using point-of-sale (POS) systems.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Job 2 -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800">Store Clerk</h3>
+                        <p class="text-gray-800 font-medium">7 Eleven Store <span class="text-gray-500 text-sm font-normal">| Jan 2023 - July 2023</span></p>
+                        <ul class="list-disc list-inside text-gray-700 mt-2 space-y-1">
+                            <li>Provided friendly and efficient customer service in a fast-paced retail environment.</li>
+                            <li>Handled cash and credit transactions, ensuring daily reports were balanced.</li>
+                            <li>Assisted with general store upkeep, including cleaning and organizing products.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Job 3 -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800">Data Entry</h3>
+                        <p class="text-gray-800 font-medium">Upwork <span class="text-gray-500 text-sm font-normal">| Jan 2017 - Jul 2018</span></p>
+                        <ul class="list-disc list-inside text-gray-700 mt-2 space-y-1">
+                            <li>Accurately entered and updated data in spreadsheets and databases.</li>
+                            <li>Verified and corrected data to ensure high-quality information.</li>
+                            <li>Maintained data confidentiality and integrity.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section>
+                <h2 class="text-2xl font-bold text-gray-800 mb-4 pb-2">Education</h2>
+                <div class="space-y-4">
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800">Bachelor of Science in Information Technology</h3>
+                        <p class="text-gray-800 font-medium">AMA Computer College Malolos <span class="text-gray-500 text-sm font-normal">| 2012 - 2016</span></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills and Projects Section -->
+            <section>
+                <h2 class="text-2xl font-bold text-gray-800 mb-4 pb-2">Skills & Projects</h2>
+                <div class="md:flex md:space-x-10 space-y-8 md:space-y-0">
+                    <!-- The 'md:flex' class makes the skills and projects appear in a column on mobile and side-by-side on medium screens and up. -->
+                    <!-- Skills -->
+                    <div class="flex-1">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Skills</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-100 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Computer literate</span>
+                            <span class="bg-gray-100 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Communication</span>
+                            <span class="bg-gray-100 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Problem-solving</span>
+                            <span class="bg-gray-100 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Time management</span>
+                            <span class="bg-gray-100 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Attention to detail</span>
+                            <span class="bg-gray-100 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Analytical thinking</span>
+                            <span class="bg-gray-100 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Research</span>
+                            <span class="bg-gray-100 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Administrative skills</span>
+                            <span class="bg-gray-100 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Web Developing</span>
+                        </div>
+                    </div>
+
+                    <!-- Projects -->
+                    <div class="flex-1">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Projects</h3>
+                        <div class="space-y-4">
+                            <!-- Project 1 -->
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Online Middleman Website</h4>
+                                <p class="text-sm text-gray-600 mt-1">
+                                    A web platform designed to facilitate secure transactions between buyers and sellers, holding funds in escrow until both parties confirm a successful delivery.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        const welcomeScreen = document.getElementById('welcome-screen');
+        const startButton = document.getElementById('start-btn');
+
+        // Helper function to convert base64 to ArrayBuffer
+        function base64ToArrayBuffer(base64) {
+            const binaryString = window.atob(base64);
+            const len = binaryString.length;
+            const bytes = new Uint8Array(len);
+            for (let i = 0; i < len; i++) {
+                bytes[i] = binaryString.charCodeAt(i);
+            }
+            return bytes.buffer;
+        }
+
+        // Helper function to convert PCM data to WAV format
+        function pcmToWav(pcm16, sampleRate) {
+            const numChannels = 1;
+            const bitsPerSample = 16;
+            const blockAlign = (numChannels * bitsPerSample) / 8;
+            const byteRate = blockAlign * sampleRate;
+            const dataLength = pcm16.length * 2; // 16-bit PCM
+
+            const buffer = new ArrayBuffer(44 + dataLength);
+            const view = new DataView(buffer);
+
+            // RIFF chunk
+            writeString(view, 0, 'RIFF');
+            view.setUint32(4, 36 + dataLength, true);
+            writeString(view, 8, 'WAVE');
+
+            // fmt chunk
+            writeString(view, 12, 'fmt ');
+            view.setUint32(16, 16, true);
+            view.setUint16(20, 1, true); // PCM format
+            view.setUint16(22, numChannels, true);
+            view.setUint32(24, sampleRate, true);
+            view.setUint32(28, byteRate, true);
+            view.setUint16(32, blockAlign, true);
+            view.setUint16(34, bitsPerSample, true);
+
+            // data chunk
+            writeString(view, 36, 'data');
+            view.setUint32(40, dataLength, true);
+
+            // Write PCM data
+            let offset = 44;
+            for (let i = 0; i < pcm16.length; i++, offset += 2) {
+                view.setInt16(offset, pcm16[i], true);
+            }
+
+            return new Blob([view], { type: 'audio/wav' });
+        }
+
+        function writeString(view, offset, string) {
+            for (let i = 0; i < string.length; i++) {
+                view.setUint8(offset + i, string.charCodeAt(i));
+            }
+        }
+
+        async function playAudioAndHideScreen() {
+            // Hide the welcome screen instantly
+            welcomeScreen.style.display = 'none';
+
+            const textToSay = "Hello, my name is Vincent Eugenio, a 30-year-old from Malolos, Philippines. I'm actively seeking a new role and I'm confident that my skills and experience would be a great asset to your team. My curriculum vitae is attached for your review. Thank you for your time and consideration.";
+            const apiKey = "AIzaSyDAtUSVrgn0weBGu1zweE3DYlbEL16TfY8"; 
+            const apiUrl = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=" + apiKey;
+
+            const payload = {
+                contents: [{
+                    parts: [{ text: textToSay }]
+                }],
+                generationConfig: {
+                    responseModalities: ["AUDIO"],
+                    speechConfig: {
+                        voiceConfig: {
+                            prebuiltVoiceConfig: { voiceName: "Orus" }
+                        }
+                    }
+                },
+                model: "gemini-2.5-flash-preview-tts"
+            };
+
+            let retries = 0;
+            const maxRetries = 5;
+            let response;
+
+            while (retries < maxRetries) {
+                try {
+                    response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    if (response.status !== 429) break; // Break if not a rate limit error
+                    const delay = Math.pow(2, retries) * 1000;
+                    await new Promise(res => setTimeout(res, delay));
+                    retries++;
+                } catch (error) {
+                    console.error('Fetch error:', error);
+                    return;
+                }
+            }
+
+            if (!response.ok) {
+                console.error('API request failed:', response.statusText);
+                return;
+            }
+
+            const result = await response.json();
+            const part = result?.candidates?.[0]?.content?.parts?.[0];
+            const audioData = part?.inlineData?.data;
+            const mimeType = part?.inlineData?.mimeType;
+
+            if (audioData && mimeType && mimeType.startsWith("audio/")) {
+                const sampleRate = parseInt(mimeType.match(/rate=(\d+)/)[1], 10);
+                const pcmData = base64ToArrayBuffer(audioData);
+                const pcm16 = new Int16Array(pcmData);
+                const wavBlob = pcmToWav(pcm16, sampleRate);
+                const audioUrl = URL.createObjectURL(wavBlob);
+                const audio = new Audio(audioUrl);
+                audio.play();
+                
+                // Optional: Revoke the URL after the audio has finished playing
+                audio.onended = () => {
+                    URL.revokeObjectURL(audioUrl);
+                };
+            } else {
+                console.error('Invalid audio data received.');
+            }
+        }
+
+        // Add event listener to the start button
+        startButton.addEventListener('click', playAudioAndHideScreen);
+    </script>
+</body>
+</html
